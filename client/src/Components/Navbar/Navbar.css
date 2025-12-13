@@ -1,0 +1,32 @@
+.Navbar {
+  i {
+    font-size: 24px;
+    text-align: center;
+    padding-right: 20px;
+  }
+  ul {
+    display: flex;
+    list-style: none;
+    padding: 10px 0;
+    text-decoration: none;
+    li {
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 20px;
+      font-weight: 300;
+      a {
+        text-decoration: none;
+        color: black;
+        padding: 7px;
+        transition: 0.2s ease-in;
+        border-radius: 4px;
+        &:hover {
+          background-color: var(--gray);
+        }
+        &.active {
+          background-color: var(--darkgreen);
+        }
+      }
+    }
+  }
+}

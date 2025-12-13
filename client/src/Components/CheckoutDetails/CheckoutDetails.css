@@ -1,0 +1,44 @@
+.CheckoutDetails {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  font-size: 18px;
+  .checkout-list {
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+    border-radius: 5px;
+    .item-total {
+      justify-self: right;
+    }
+    li {
+      display: grid;
+      grid-template-columns: 20px 1fr max-content 70px;
+      gap: 20px;
+      .item-quantity {
+        border-right: 2px solid var(--white);
+        padding-right: 10px;
+      }
+    }
+  }
+  .total {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .total-list {
+    background-color: white;
+    width: 50%;
+    padding: 20px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+    div {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+  }
+  button {
+    align-self: flex-end;
+    width: 100%;
+    margin-top: 20px;
+  }
+}

@@ -1,0 +1,29 @@
+.CartItem {
+  border-radius: 4px;
+  background-color: whitesmoke;
+  margin: 10px 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  span {
+    display: flex;
+    font-weight: 600;
+    align-items: center;
+    justify-content: space-between;
+  }
+  a {
+    text-decoration: none;
+    color: black;
+
+    &:hover {
+      color: var(--darkgreen);
+    }
+  }
+  &:hover {
+    cursor: pointer;
+    transition: 0.2s ease-in;
+    background-color: var(--white);
+  }
+}
